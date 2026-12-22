@@ -2,6 +2,8 @@
   "name": "asuna-math-tutor",
   "version": "0.2.0",
   "description": "Asuna Math Tutor — multimodal tutor for differential equations and mathematical physics",
+  "author": "Alexius (KaDZuto)",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",

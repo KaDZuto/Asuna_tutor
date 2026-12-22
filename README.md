@@ -98,4 +98,4 @@ resources/      аватар Live2D (в репозитории не хранит
 
 ## Лицензия
 
-MIT — см. `LICENSE`. Live2D-модели и Cubism Core в репозиторий не входят и под MIT не попадают.
+MITNC-1.0 (MIT + NO CLAUDE) — см. [LICENSE](LICENSE). Live2D-модели и Cubism Core в репозиторий не входят и под MITNC-1.0 не попадают.
